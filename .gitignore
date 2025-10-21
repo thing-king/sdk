@@ -1,0 +1,8 @@
+libthing_build.so
+thing.so
+thx_db
+src/test.nim
+dbs/
+bin/
+.vscode/
+nim.cfg
